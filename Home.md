@@ -11,4 +11,7 @@ Why type safety?
 
 - Catch incompatible type conversions at compile time .vs run time (as with loosely typed languages)
 
+- Functional language short commings
+  - no support for generics which results in lots of repeating code
+
    
